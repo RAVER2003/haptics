@@ -1,0 +1,6 @@
+{
+  "gamma": 1.2271267584423908,
+  "poisson_ratio": 0.35,
+  "fit_objective": "squared logarithmic force error",
+  "training_rows": 250
+}

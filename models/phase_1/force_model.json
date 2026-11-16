@@ -1,0 +1,19 @@
+{
+  "model_type": "stiffness_scaled_power_law",
+  "c_n": 0.03666217568128769,
+  "alpha": 1.5451693853149326,
+  "beta": 0.5683904199127595,
+  "reference_depth_mm": 0.25,
+  "reference_stiffness_kpa": 40.0,
+  "reference_radius_mm": 15.0,
+  "metrics": {
+    "train": {
+      "rmse_n": 0.0005720494495126512,
+      "mean_absolute_relative_error_pct": 1.3628606749690049
+    },
+    "test": {
+      "rmse_n": 0.0005305633755453848,
+      "mean_absolute_relative_error_pct": 1.3209355470392374
+    }
+  }
+}

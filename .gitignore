@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary folders
+pad_inputs_*/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

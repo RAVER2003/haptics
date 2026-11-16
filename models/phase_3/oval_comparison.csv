@@ -1,0 +1,3 @@
+model,pressure_error_pct,force_error_pct,footprint_iou_pct
+Circular baseline,40.18876566089706,0.9945665767649163,74.19354838709677
+Rotated oval,12.839416854635633,0.9945665767648976,100.0

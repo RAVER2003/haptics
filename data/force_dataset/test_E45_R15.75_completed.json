@@ -1,0 +1,13 @@
+{
+  "config": {
+    "width_mm": 12.0,
+    "backing_height_mm": 8.0,
+    "curvature_radius_mm": 15.75,
+    "young_modulus_kpa": 45,
+    "poisson_ratio": 0.35,
+    "peak_depth_mm": 0.4,
+    "points_per_side": 19,
+    "layers": 9
+  },
+  "source_file": "data/press_20261116_190213_372371.h5"
+}

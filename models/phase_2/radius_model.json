@@ -1,0 +1,35 @@
+{
+  "model_type": "geometric_radius_with_log_linear_correction",
+  "coefficients": {
+    "intercept": 0.031521205163203656,
+    "log_depth": 0.041131614665679384,
+    "log_stiffness": 0.005654360916855466,
+    "log_curvature": 0.01935536682722675
+  },
+  "reference_depth_mm": 0.25,
+  "reference_stiffness_kpa": 40.0,
+  "reference_curvature_radius_mm": 15.0,
+  "output_unit": "mm",
+  "pressure_profile": "sqrt(max(0, 1 - (rho/a)^2))",
+  "target_source": "radius fitted using SOFA force and pressure",
+  "training_rows": 250,
+  "training_domain": {
+    "depth_mm": [
+      0.04,
+      0.4
+    ],
+    "stiffness_kpa": [
+      20.0,
+      60.0
+    ],
+    "curvature_radius_mm": [
+      12.0,
+      18.0
+    ]
+  },
+  "training_metrics": {
+    "rmse_mm": 0.028232215423711744,
+    "mean_relative_error_pct": 1.4628552492055968,
+    "worst_relative_error_pct": 5.362295213681492
+  }
+}

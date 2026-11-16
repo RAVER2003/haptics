@@ -1,0 +1,23 @@
+{
+  "model_type": "quadratic_log_radius_correction",
+  "reference_depth_mm": 0.25,
+  "reference_stiffness_kpa": 40.0,
+  "reference_curvature_radius_mm": 15.0,
+  "training_rows": 250,
+  "ridge_alpha": 0.1,
+  "training_domain": {
+    "depth_mm": [
+      0.04,
+      0.4
+    ],
+    "stiffness_kpa": [
+      20.0,
+      60.0
+    ],
+    "curvature_radius_mm": [
+      12.0,
+      18.0
+    ]
+  },
+  "mean_training_radius_error_pct": 1.3568576099685374
+}

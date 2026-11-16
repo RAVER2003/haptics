@@ -1,0 +1,3 @@
+model,mean_radius_error_pct,mean_pressure_error_pct,worst_pressure_error_pct,pooled_pressure_error_pct
+Current linear correction,1.5321213424915805,7.346482433852765,110.07670341362842,5.829266246410158
+Quadratic correction,1.6114365901694918,5.392778373224196,21.817097406712918,5.37459125577769
