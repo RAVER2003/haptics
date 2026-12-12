@@ -15,3 +15,10 @@ pad_inputs_*/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local simulation data, generated artifacts, and reference papers
+data/
+models/
+docs/images/
+*.log
+literature review/
